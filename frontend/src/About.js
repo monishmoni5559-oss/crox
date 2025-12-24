@@ -1,20 +1,20 @@
-// import React, { useState } from "react";
+import React, { useState } from "react";
 
-// function About() {
-// const [data, setData] = useState(1);
-// const inc = () => setData(data + 1);
-// const dec = () => setData(data - 1);
+function About() {
+    const [data, setData] = useState(1);
+    const inc = () => setData(data + 1);
+    const dec = () => setData(data - 1);
 
-//   return (
-//      <div>
-//        <h1>{data}</h1>
-//      <button onClick={inc}>Increment</button>
-//        <button onClick={dec}>Decrement</button>
-//      </div>
-//    );
-//  }
+    return (
+        <div>
+            <h1>{data}</h1>
+            <button onClick={inc}>Increment</button>
+            <button onClick={dec}>Decrement</button>
+        </div>
+    );
+}
 
-//  export default About;
+export default About;
 
 
 // function Welcome(props) {

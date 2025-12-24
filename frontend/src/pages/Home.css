@@ -1,8 +1,12 @@
-.row-2{
+/* *{
+    border-style: solid;
+} */
+.row-2 {
     width: 100%;
     height: 60vh;
 }
-img{
+
+img {
     width: 100%;
     height: 60vh;
 }
@@ -19,13 +23,15 @@ img{
 
 
 
-.row-4{
+.row-4 {
     width: 100%;
     overflow: scroll;
     display: flex;
     gap: 20px;
+    height: 50vh !important;
 }
-.rowcad img{
+
+.rowcad img {
     width: 180px !important;
     height: 30vh;
     margin-top: 30px;
@@ -43,9 +49,9 @@ img{
 
 
 
-.row-5{
+.row-5 {
     width: 100%;
-    height: 60vh;
+    height: 60vh !important;
 }
 
 
@@ -63,11 +69,12 @@ img{
 
 
 
-.row-6{
+.row-6 {
     width: 100%;
     height: 8vh;
 }
-.row-6 h5{
+
+.row-6 h5 {
     padding-top: 10px;
 }
 
@@ -85,12 +92,13 @@ img{
 
 
 
-.row-7{
+.row-7 {
     width: 100%;
     display: flex;
     gap: 10px;
 }
-.rowcad img{
+
+.rowcad img {
     width: 180px !important;
     height: 30vh;
     margin-top: 30px;
@@ -106,7 +114,7 @@ img{
 
 
 
-.row-8{
+.row-8 {
     width: 100%;
     height: 60vh;
 }
@@ -120,11 +128,12 @@ img{
 
 
 
-.row-9{
+.row-9 {
     width: 100%;
     height: 8vh;
 }
-.row-9 h5{
+
+.row-9 h5 {
     padding-top: 10px;
 }
 
@@ -135,12 +144,13 @@ img{
 
 
 
-.row-10{
+.row-10 {
     width: 100%;
     display: flex;
     gap: 10px;
 }
-.rowcad img{
+
+.rowcad img {
     width: 180px !important;
     height: 30vh;
     margin-top: 30px;
@@ -159,7 +169,7 @@ img{
 
 
 
-.row-11{
+.row-11 {
     width: 100%;
     height: 63vh;
 }
@@ -171,11 +181,12 @@ img{
 
 
 
-.row-12{
+.row-12 {
     width: 100%;
     height: 8vh;
 }
-.row-12 h5{
+
+.row-12 h5 {
     padding-top: 10px;
 }
 
@@ -188,13 +199,14 @@ img{
 
 
 
-.row-13{
+.row-13 {
     width: 100%;
     overflow: scroll;
     display: flex;
     gap: 20px;
 }
-.rowcad img{
+
+.rowcad img {
     width: 180px !important;
     height: 30vh;
     margin-top: 30px;
@@ -208,7 +220,7 @@ img{
 
 
 
-.row-14{
+.row-14 {
     width: 100%;
     height: 60vh;
 }
@@ -219,42 +231,50 @@ img{
 
 
 
-.row-15{
+.row-15 {
     width: 100%;
     height: 40vh;
     display: flex;
     align-items: center;
 }
-.lastcol-1{
+
+.lastcol-1 {
     width: 25%;
     text-align: center;
 }
-.lastcol-2{
+
+.lastcol-2 {
     width: 25%;
     text-align: center;
 }
-.lastcol-3{
+
+.lastcol-3 {
     width: 25%;
     text-align: center;
 }
-.lastcol-4{
+
+.lastcol-4 {
     width: 25%;
     text-align: center;
 }
-.lastcol-1 img{
+
+.lastcol-1 img {
     width: 100px;
     height: 50px;
-    
+
 }
-.lastcol-2 img{
+
+.lastcol-2 img {
     width: 50px;
     height: 50px;
 }
-.lastcol-3 img{
+
+.lastcol-3 img {
     width: 50px;
     height: 50px;
 }
-.lastcol-4 img{
+
+.lastcol-4 img {
     width: 50px;
     height: 50px;
 }

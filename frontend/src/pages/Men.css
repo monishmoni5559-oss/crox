@@ -1,11 +1,12 @@
-.row-3{
+.row-3 {
     display: flex;
     width: 100%;
     height: 45vh;
     gap: 20px;
     overflow: scroll;
 }
-.card{
+
+.card {
     margin-top: 33px;
 }
 
@@ -24,18 +25,21 @@
 
 
 
-.row-4{
+.row-4 {
     width: 100%;
     height: 10vh;
     display: flex;
 }
-.ncol-1{
+
+.ncol-1 {
     width: 70%;
     display: flex;
 }
-.nav-item-1{
+
+.nav-item-1 {
     padding-left: 50px;
 }
+
 .m {
     padding-top: 15px;
 }
@@ -61,16 +65,18 @@
 
 
 
-.row-5{
+.row-5 {
     width: 100%;
     height: 75vh;
     display: flex;
     gap: 40px;
 }
-.a{
+
+.a {
     font-size: 10px;
 }
-.b{
+
+.b {
     font-size: 13px;
 }
 
@@ -101,22 +107,26 @@
 
 
 
-.row-6{
+.row-6 {
     width: 100%;
     height: 75vh;
     display: flex;
     gap: 40px;
 }
-.a{
+
+.a {
     font-size: 10px;
 }
-.b{
+
+.b {
     font-size: 13px;
 }
-.cardstyle{
-    width: 10rem; 
+
+.cardstyle {
+    width: 10rem;
     height: 15rem;
 }
-.cardwidth{
+
+.cardwidth {
     width: 17rem;
 }
